@@ -93,6 +93,5 @@ trained weights.
 ```
 Code/                  Streamlit app, prediction script and data-preparation scripts
 detect/train/          training run: args, metrics, plots, weights, prediction images
-docs/                  project report (French), slides and figures/ (detection examples)
 Note.txt               setup note from the original project
 ```
