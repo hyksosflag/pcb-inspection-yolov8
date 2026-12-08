@@ -3,7 +3,6 @@
 Automatic detection of six defect types on printed circuit boards (PCBs) using YOLOv8, with a Streamlit interface for
 image analysis and for training on a user's own dataset.
 
-Team project (2024–2025) by Fatima Ezzahra Errogui and Hamza Samih. The full write-up is in French in `docs/`.
 
 ## Defect classes
 
