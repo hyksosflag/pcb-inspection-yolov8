@@ -1,0 +1,3 @@
+Il faut changer le chemin du model dans le code(Errogui_Samih_AI\Code\model_last_last.py).
+
+le model(Errogui_Samih_AI\detect\train\weights\best.pt).
